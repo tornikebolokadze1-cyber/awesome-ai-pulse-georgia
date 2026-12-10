@@ -1,0 +1,19 @@
+{
+  "name": "awesome-ai-pulse-georgia",
+  "version": "0.1.0",
+  "description": "Search the AI Pulse Georgia collection of curated AI repos from inside Claude Code, in Georgian or English.",
+  "author": {
+    "name": "AI Pulse Georgia",
+    "url": "https://aipulsegeorgia.ge"
+  },
+  "homepage": "https://github.com/tornikebolokadze1-cyber/awesome-ai-pulse-georgia",
+  "repository": "https://github.com/tornikebolokadze1-cyber/awesome-ai-pulse-georgia",
+  "license": "MIT",
+  "keywords": [
+    "awesome-list",
+    "ai-agents",
+    "mcp",
+    "georgian",
+    "ai-pulse-georgia"
+  ]
+}

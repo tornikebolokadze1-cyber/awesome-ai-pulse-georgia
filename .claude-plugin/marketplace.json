@@ -1,0 +1,17 @@
+{
+  "name": "ai-pulse-georgia",
+  "owner": {
+    "name": "AI Pulse Georgia"
+  },
+  "metadata": {
+    "description": "Claude Code plugins by AI Pulse Georgia."
+  },
+  "plugins": [
+    {
+      "name": "awesome-ai-pulse-georgia",
+      "source": "./plugins/awesome-ai-pulse-georgia",
+      "description": "Search the AI Pulse Georgia collection of curated AI repos (agents, coding tools, MCP servers, RAG, browser automation and more) from inside Claude Code, in Georgian or English.",
+      "category": "productivity"
+    }
+  ]
+}

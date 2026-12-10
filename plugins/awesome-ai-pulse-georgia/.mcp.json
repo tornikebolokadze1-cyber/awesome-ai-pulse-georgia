@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aipulsegeorgia": {
+      "command": "npx",
+      "args": ["-y", "-p", "@aipulsegeorgia/mcp-server", "aipulsegeorgia-mcp"]
+    }
+  }
+}

@@ -25,7 +25,18 @@
 
 ეს მთელი კოლექცია ხელმისაწვდომია **MCP server-ად** — Claude Code-ის, Cursor-ის, Codex-ის ან ნებისმიერი MCP-თავსებადი client-ის შიგნიდან 404 რეპოს ეძებ ბუნებრივი ენით. ნაცვლად იმისა, რომ GitHub-ი გახსნა და README-ი დააქოქო, AI ასისტენტს ჰკითხე *"აი Pulse-ის კოლექციაში რა არის საუკეთესო RAG-ისთვის?"* — სწორ რეპოს ქართული აღწერით დაგიბრუნებს.
 
-**MCP Install** — `~/.claude/claude_desktop_config.json` ან Cursor MCP settings-ში:
+### 🧩 Claude Code-ის პლაგინი — ორი ბრძანებით
+
+Claude Code-ში ყველაზე მარტივი გზა პლაგინია: MCP server-ი, `find-ai-tools` skill-ი და `/awesome` ბრძანება ერთად დაყენდება, კონფიგურაციის ფაილის ხელით რედაქტირების გარეშე.
+
+```
+/plugin marketplace add tornikebolokadze1-cyber/awesome-ai-pulse-georgia
+/plugin install awesome-ai-pulse-georgia@ai-pulse-georgia
+```
+
+შემდეგ უბრალოდ ჰკითხე Claude-ს, ან ჩაწერე `/awesome rag memory`. დეტალები: [`plugins/awesome-ai-pulse-georgia`](./plugins/awesome-ai-pulse-georgia/).
+
+**MCP Install** (სხვა client-ებისთვის) — `~/.claude/claude_desktop_config.json` ან Cursor MCP settings-ში:
 
 ```json
 {

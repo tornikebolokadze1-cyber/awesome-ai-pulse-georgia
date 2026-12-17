@@ -1846,5 +1846,9 @@
   "mnfst/awesome-free-llm-apis": {
     "description": "List of Permanent Free LLM API  (API Keys)",
     "fetchedAt": "2026-10-20T11:47:22.755Z"
+  },
+  "ClickHouse/loom": {
+    "description": "The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.",
+    "fetchedAt": "2026-12-17T03:57:33.211Z"
   }
 }

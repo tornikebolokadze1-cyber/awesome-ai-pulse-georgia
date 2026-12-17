@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-09T15:25:30.092Z",
-  "totalRepos": 404,
+  "generated": "2026-12-17T03:57:33.313Z",
+  "totalRepos": 405,
   "categories": [
     {
       "slug": "coding",
@@ -63,7 +63,7 @@
       "emoji": "🧠",
       "english": "Memory, RAG & Documents",
       "georgian": "მეხსიერება, RAG და დოკუმენტები",
-      "count": 24
+      "count": 25
     },
     {
       "slug": "agentinfra",
@@ -2449,6 +2449,17 @@
       "categoryEmoji": "🧠",
       "categoryGeorgian": "მეხსიერება, RAG და დოკუმენტები",
       "descriptionEn": "Graph-Native Infrastructure for Context and Accountable AI Systems"
+    },
+    {
+      "name": "ClickHouse Loom",
+      "url": "https://github.com/ClickHouse/loom",
+      "stars": "334",
+      "description": "ClickHouse Loom — self-hosted, Apache-2.0 სერვერი, სადაც გუნდის coding აგენტები (Claude Code, Codex, Cursor, Gemini CLI, ნებისმიერი MCP კლიენტი) იზიარებენ მეხსიერებას, კოდის ინდექსს და დოკუმენტების ძიებას; კოდთან დაკავშირებული გაკვეთილები ინიშნება, როცა ეს კოდი იცვლება.",
+      "starsNumeric": 334,
+      "categorySlug": "memory",
+      "categoryEmoji": "🧠",
+      "categoryGeorgian": "მეხსიერება, RAG და დოკუმენტები",
+      "descriptionEn": "The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes."
     },
     {
       "name": "Langfuse",

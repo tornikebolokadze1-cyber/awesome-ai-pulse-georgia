@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"/></a>
-  <img src="https://img.shields.io/badge/repos-404-00D0FF?style=flat-square&labelColor=111827&v=38" alt="Repos"/>
+  <img src="https://img.shields.io/badge/repos-405-00D0FF?style=flat-square&labelColor=111827&v=39" alt="Repos"/>
   <img src="https://img.shields.io/badge/categories-21-A949DA?style=flat-square&labelColor=111827" alt="Categories"/>
   <img src="https://img.shields.io/badge/made_in-Georgia_%F0%9F%87%AC%F0%9F%87%AA-00D0FF?style=flat-square&labelColor=111827" alt="Made in Georgia"/>
   <a href="https://aipulsegeorgia.ge"><img src="https://img.shields.io/badge/aipulsegeorgia.ge-website-A949DA?style=flat-square&labelColor=111827" alt="Website"/></a>
@@ -23,7 +23,7 @@
 
 ## ⚡ გამოიყენე Claude Code-ში / Cursor-ში — MCP Server-ით ან CLI-ით
 
-ეს მთელი კოლექცია ხელმისაწვდომია **MCP server-ად** — Claude Code-ის, Cursor-ის, Codex-ის ან ნებისმიერი MCP-თავსებადი client-ის შიგნიდან 404 რეპოს ეძებ ბუნებრივი ენით. ნაცვლად იმისა, რომ GitHub-ი გახსნა და README-ი დააქოქო, AI ასისტენტს ჰკითხე *"აი Pulse-ის კოლექციაში რა არის საუკეთესო RAG-ისთვის?"* — სწორ რეპოს ქართული აღწერით დაგიბრუნებს.
+ეს მთელი კოლექცია ხელმისაწვდომია **MCP server-ად** — Claude Code-ის, Cursor-ის, Codex-ის ან ნებისმიერი MCP-თავსებადი client-ის შიგნიდან 405 რეპოს ეძებ ბუნებრივი ენით. ნაცვლად იმისა, რომ GitHub-ი გახსნა და README-ი დააქოქო, AI ასისტენტს ჰკითხე *"აი Pulse-ის კოლექციაში რა არის საუკეთესო RAG-ისთვის?"* — სწორ რეპოს ქართული აღწერით დაგიბრუნებს.
 
 **MCP Install** — `~/.claude/claude_desktop_config.json` ან Cursor MCP settings-ში:
 
@@ -48,7 +48,7 @@ npx -p @aipulsegeorgia/mcp-server aipulse stats
 
 ბრძანებები: `categories` · `list` · `search` · `get` · `stats` — ფლაგებით `-c/--category`, `-n/--limit`, `-l/--lang en|ka|both`, `--json`.
 
-> *Available as an MCP server **and an `aipulse` CLI** — query 404 curated AI repos from Claude Code, Cursor, any MCP client, or straight from your terminal.* Full docs: [`mcp/README.md`](./mcp/README.md) · Source: [`mcp/`](./mcp/)
+> *Available as an MCP server **and an `aipulse` CLI** — query 405 curated AI repos from Claude Code, Cursor, any MCP client, or straight from your terminal.* Full docs: [`mcp/README.md`](./mcp/README.md) · Source: [`mcp/`](./mcp/)
 
 ---
 
@@ -369,6 +369,7 @@ npx -p @aipulsegeorgia/mcp-server aipulse stats
 | [TencentDB Agent Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | 31K | TencentDB Agent Memory — სრულად ლოკალური გრძელვადიანი მეხსიერება AI აგენტებისთვის, 4-დონიანი პროგრესული pipeline-ით, გარე API-ზე დამოკიდებულების გარეშე. TypeScript, Tencent Cloud-ის მიერ. |
 | [anydoc](https://github.com/firecrawl/anydoc) | 23K | anydoc Firecrawl-ის სწრაფი Rust ბიბლიოთეკაა, რომელიც Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV და PDF ფაილებს სუფთა GitHub-Flavored Markdown-ად აქცევს — ერთცალობით მილიწამებში და ერთი თანმიმდევრული გამოსავლით, რაც ფორმატიც არ უნდა შევიდეს. Node.js და Python bindings აქვს, WebAssembly დემო ბრაუზერში ლოკალურად მუშაობს (ფაილები მანქანას არ ტოვებს) და Agent Skill-ად ვრცელდება, რომ აგენტმა გზად შემხვედრი ნებისმიერი დოკუმენტი წაიკითხოს. Microsoft-ის MarkItDown-ის (ასევე ამ კოლექციაში) პირდაპირი Rust კონკურენტი, MIT, 2026 წლის აგვისტოდან. |
 | [Semantica](https://github.com/semantica-agi/semantica) | 14K | Semantica graph-native ინფრასტრუქტურაა კონტექსტისა და „ანგარიშვალდებული" AI სისტემებისთვის — ძვირი საწარმოო პლატფორმების ღია, დეველოპერზე ორიენტირებული ალტერნატივა. საწარმოს მონაცემებს ითვისებს, მთავარს ამოიღებს, context graph-სა და knowledge graph-ს აშენებს და მათზე გრაფის ანალიტიკასა და მიზეზობრივ მსჯელობას უშვებს — ყოველი გადაწყვეტილების წარმომავლობით (provenance). ონტოლოგიების მართვა, დეტერმინისტული მსჯელობა, სრული მიკვლევადობა, vendor lock-in-ის გარეშე. Python, MIT; 2025 წლის ივნისიდან არსებობს, 2026 წლის აგვისტოში ერთ თვეში 10,000 ვარსკვლავი მოაგროვა. |
+| [ClickHouse Loom](https://github.com/ClickHouse/loom) | 334 | ClickHouse Loom — self-hosted, Apache-2.0 სერვერი, სადაც გუნდის coding აგენტები (Claude Code, Codex, Cursor, Gemini CLI, ნებისმიერი MCP კლიენტი) იზიარებენ მეხსიერებას, კოდის ინდექსს და დოკუმენტების ძიებას; კოდთან დაკავშირებული გაკვეთილები ინიშნება, როცა ეს კოდი იცვლება. |
 
 ---
 

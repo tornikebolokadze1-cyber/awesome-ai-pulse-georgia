@@ -3752,6 +3752,15 @@
       "desc": "Anthropic-ის აგენტური coding ხელსაწყო, რომელიც პირდაპირ ტერმინალში ცხოვრობს, შენს კოდბაზას ესმის და რუტინულ ამოცანებს თავად ასრულებს. ამ მთელი კოლექციის გრავიტაციული ცენტრი — პლაგინების, skill-ებისა და MCP სერვერების უმეტესობა სწორედ Claude Code-ის ეკოსისტემაშია.",
       "stars": 155076,
       "isHub": true
+    },
+    {
+      "id": "loom",
+      "label": "ClickHouse Loom",
+      "category": "memory",
+      "url": "https://github.com/ClickHouse/loom",
+      "desc": "ClickHouse Loom — self-hosted, Apache-2.0 სერვერი, სადაც გუნდის coding აგენტები (Claude Code, Codex, Cursor, Gemini CLI, ნებისმიერი MCP კლიენტი) იზიარებენ მეხსიერებას, კოდის ინდექსს და დოკუმენტების ძიებას; კოდთან დაკავშირებული გაკვეთილები ინიშნება, როცა ეს კოდი იცვლება.",
+      "descEn": "The context plane for coding agents: memory, code and docs linked on one self-hosted server. Lessons follow your code and get flagged when it changes.",
+      "stars": 334
     }
   ],
   "links": [
@@ -6669,6 +6678,16 @@
       "source": "markitdown",
       "target": "code-graph-rag",
       "type": "cross"
+    },
+    {
+      "source": "loom",
+      "target": "markitdown",
+      "type": "cluster"
+    },
+    {
+      "source": "claude-code",
+      "target": "loom",
+      "type": "hub"
     }
   ]
 }
